@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    /* Header*/ 
+    --border-header:1px solid black ; 
+
+    /*For Header */
+    --fs-logo: 18px ;
+    --fw-logo: 700;
+    --clr-logo: rgb(228, 226, 226);
+
+    /*For Header links */
+    --clr-link: rgb(223, 219, 219) ;
+    --fs-link: 15px;
+    
+   /* For main*/
+   --bgclr-contianer: rgb(41, 40, 40) ; 
+
+    /* For Hero span*/
+    --bgclr-span: linear-gradient(333deg, #ad8bc6 37%, #c787db 43%, #980ffa 75%);
+    --clr-span: rgb(97, 6, 85);
+    --fs-span: 12px ;
+
+    /*For Hero  H1 */
+    --clr-h1: white;
+    --fs-h1: clamp(2rem, 5vw, 4.5rem);
+    --fw-h1: 700;
+    
+    /* For Hero p*/
+    --clr-p: grey;
+    --fs-p:1rem;
+
+    /*For buttons */  
+    --border-btn: 1px gray solid ;
+    --clr-btn: white ; 
+
+    /* About*/ 
+    --fs-h2:clamp(1.5rem, 3.5vw, 2.5rem) ;
+
+
+/* */    
+}
+
+.container{
+    color: white;
+    font-family: sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--bgclr-contianer);
+    border-bottom: white 1px solid;
+}
+header{
+   
+    display: flex;
+    justify-content: space-between;
+    border: var(--border-header);
+    padding: 20px;
+    align-items: center;
+    
+}
+.logo{
+    color: var(--clr-logo);
+    font-size: var(--fs-logo);
+    font-weight: var(--fw-logo);
+}
+.links{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+.link{
+    padding: 10px;
+    color: var(--clr-link);
+    font-size: var(--fs-link);
+}
+main{
+  
+    display: flex;
+    flex: 1;
+}
+#home{
+    padding: 5rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+}
+.home-span{
+    background: var(--bgclr-span);
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: var(--clr-span);
+    text-transform: uppercase;
+    font-size: var(--fs-span);
+    font-weight: 700;
+}
+.home-h1{
+    font-size: var(--fs-h1);
+}
+.home-p{
+    font-size: var(--fs-p);
+    color: var(--clr-p);
+}
+.btns{
+    display: flex;
+    gap: 10px;
+}
+.btns button{
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: transparent;
+    border:var(--border-btn);
+    color: var(--clr-btn);
+    font-weight: bold;
+    cursor: pointer;
+    transition: ease 0.3s;
+}   
+.btns button:hover{
+    color: black;
+    background-color: white;
+
+}
+.main-ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.main-ul li{
+    background-color: rgb(0, 0, 0);
+    padding: 2px 10px;
+    border-radius: 2px;
+    color: grey;
+    border-radius: 5px;
+}
+
+.hidden{
+    display: none;
+    justify-content: center;
+    padding: 5rem 2.5rem;
+    gap: 20px;
+    width: 100%;
+}
+#about{
+    flex-direction: column;
+}
+.about-h2{ font-size: var(--fs-h2);}
+.about-p{ color: var(--clr-p);}
+.about-ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+.about-ul li{
+    background-color: rgb(0, 0, 0);
+    padding: 2px 10px;
+    border-radius: 2px;
+    color: grey;
+}
+#contact{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+}
+.contact-h2{ font-size: var(--fs-h2);}
+.contact-span{color: var(--clr-p);}
+.chat{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.inp{
+    width: 50%;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: transparent;
+    border:var(--border-btn);
+    color: var(--clr-btn);
+
+}
+.chat button{
+    padding: 10px;
+    width: fit-content;
+    border-radius: 5px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: transparent;
+    border:var(--border-btn);
+    color: var(--clr-btn);
+    font-weight: bold;
+    cursor: pointer;
+    transition: ease 0.3s;
+}   
+.chat button:hover{
+    color: black;
+    background-color: white;
+
+}
+.contact-ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact-ul li{
+    background-color: rgb(0, 0, 0);
+    padding: 2px 10px;
+    border-radius: 2px;
+    color: grey;
+    border-radius: 5px;
+}

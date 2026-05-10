@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --ff-container: 'Inter', sans-serif;
+    --fs-h1: clamp(2rem, 5vw, 4.5rem);
+    --fs-h2: clamp(1.5rem, 3.5vw, 2.5rem);
+    --fs-h3: clamp(1.25rem, 2.5vw, 1.75rem);
+    --fs-tag: 13px;
+    --fs-body: 16px;
+    
+    --clr-h1: black;
+    --clr-body: grey;
+    --clr-link: gray;
+    --tag-color: rgb(121, 6, 230);
+    --tag-bgcolor: rgba(178, 130, 223,0.4);
+
+    --btn-bgclr: white ;
+    --btn-clr:white ;
+    --clr-code:rgb(74, 74, 231);
+}
+
+
+
+.container{
+    font-family: var(--ff-container);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    border-bottom: 1px rgb(210, 210, 210) solid;
+    align-items: center;
+}
+.logo{  color: black;  font-weight: bold;}
+.headerlinks{ display: flex;  gap: 10px; }
+.link{
+    padding: 10px;
+    text-decoration: none;
+    color: var(--clr-link);
+}
+main{
+    background-color: var(--bgclr-body);
+    display: flex;
+    gap: 20px;
+    flex: 1;
+}
+.typography{
+    padding: 5rem 2.5rem;
+    border-right: 1px rgb(210, 210, 210) solid;
+    flex: 2;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.typography h1{ 
+    font-size: var(--fs-h1);
+    color: var(--clr-h1);
+
+}
+.typography span{
+    font-weight: bold;
+    color: var(--tag-color);
+     font-size: var(--fs-tag); 
+     background-color: var(--tag-bgcolor);
+     width: fit-content;
+     padding: 5px;
+     text-transform: uppercase;
+     border-radius: 5px;
+    }
+.syntax{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px   ;
+}
+.examples{
+    padding: 10px;
+    display: flex;
+    flex-direction:column ;
+   
+}
+.btns{
+    display: flex;
+    gap: 10px;
+}
+.btns button{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px rgb(234, 234, 234) solid;
+    color: var(--btn-clr);
+    background-color: var(--btn-bgclr);
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+.btns button:hover{
+    background-color: black;
+}
+.code{
+    color: var(--clr-code);
+    font-size: var(--fs-tag);
+}
+.comment{
+    font-size: var(--fs-tag);
+
+}

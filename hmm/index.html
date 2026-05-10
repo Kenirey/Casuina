@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+
+<div class="container">
+
+<header>
+
+    <div class="logo">
+        <span>devstudio.</span>
+    </div>
+
+    <div class="links">
+    <a class="link" onclick="showPage('home')">Home</a>
+    <a class="link" onclick="showPage('about')">About</a>
+    <a class="link" onclick="showPage('contact')">Contact</a>
+    </div>
+
+</header>
+
+<main>
+
+<section id="home" class="page">
+
+    <span class="home-span">Open to freelance</span>
+    <h1 class="home-h1">Build thing that matters.</h1>
+    <p class="home-p">Full-stack developer focused on clean code and great user experiences. Based in the Philippines.</p>
+
+    <div class="btns">
+        <button>View my Work</button>
+        <button>Get in touch</button>
+    </div>
+
+    <ul class="main-ul">
+        <li> tag: text-transform uppercase, fs 10–11px</li>
+        <li> h1: clamp(2rem, 5vw, 4.5rem), fw 700</li>
+        <li>body: 14–17px, color muted, lh 1.65</li>
+        <li>buttons: primary dark, ghost transparent</li>
+    </ul>
+
+
+
+</section>
+
+<section id="about" class="page hidden">
+
+    <h2 class="about-h2">About me</h2>
+    <p class="about-p">First-year BSIT student building toward full-stack web development. Focused on clean UI, good code, and eventually freelancing on Upwork and Fiverr.</p>
+    
+    <ul class="about-ul">
+        <li>same layout, different content</li>
+        <li>h2 size: clamp(1.5rem, 3.5vw, 2.5rem)</li>
+        <li> body same — consistent across pages</li>
+    </ul>
+
+
+
+</section>
+
+
+<section id="contact" class="page hidden">
+
+    <h2 class="contact-h2">Get in Touch</h2>
+    <span class="contact-span">Have a project in mind? Send me a message. </span>
+    <div class="chat">
+
+    <input type="text" name="" id="inp-name" class="inp">
+    <input type="text"  name="" id="inp-address"class = "inp">
+   <textarea name="" id="contact-textarea" class="inp">Enter message here</textarea>
+    <button class="btn">Send message</button>
+</div>
+        <ul class="contact-ul">
+            <li> form inputs: same font, consistent padding</li>
+            <li> button: reuse same .btn-p class</li>
+        </ul>
+
+</section>
+
+
+
+</main>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>

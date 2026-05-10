@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <title>Causina</title>
+    <link rel="icon" href="icon.png">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+
+
+    <div class="container">
+
+        <header>
+
+            
+                <span class="head-logo"  onclick="showPage('home')">Cuisi<span>na</span></span>
+
+                <div class="head-link">
+
+                    <a class="link" onclick="showPage('home')">Home</a>
+                    <a class="link" onclick="showPage('menu')">Menu</a>
+                    <a class="link" onclick="showPage('reserve')">Reserve</a>
+
+                </div>
+
+        </header>
+
+
+
+
+            <main>
+
+
+                <section id="home" class="page">
+
+                    <div class="intro">
+                        <span class="small">Now Open Daily</span>
+                        <h1>Modern Filipino <span class="h1-span">flavors, fresh</span> everyday.</h1>
+                        <p>Farm-to-table Filipino cuisine. Rooted in tradition, plated for today.</p>
+                        <div class="btns">
+                            <button onclick="showPage('menu')">View our Menu</button>
+                            <button onclick="showPage('reserve')">Reserve a table</button>
+                        </div>
+                        <div class="rating-cards">
+
+                            <div class="card">
+                                <h5>12+</h5>
+                                <span>Years serving</span>
+                            </div>
+
+                            <div class="card">
+                                <h5>20+</h5>
+                                <span>Menu Items</span>
+                            </div>
+
+                            <div class="card">
+                                <h5>4.9</h5>
+                                <span>Average rating</span>
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+
+
+                    <div class="sidepic">
+
+                          <div class="description">
+
+                            <h2 class=" Name">Grilled Tilapia </h2>
+                            <p>Freshly caught tilapia, grilled over open flame with calamansi marinade and native spices. Served with steamed rice and sawsawan.</p>
+
+
+                          </div>
+
+                    </div>
+                 
+                </section>
+
+
+
+
+
+
+
+
+                <section id="menu" class="page hidden">
+                    
+                    <div class="menu-title-one">
+                        <div class="menu-title" >
+                        <h2><span style="color:#3B6D11;">Causi</span><span style="color:  #C0DD97;">na</span> Menu</h2>
+                        <p>Lutong bahay na panlasang Pilipino. Fresh araw-araw.</p>
+                    </div>
+                    <div class="reserve">
+                         <h3>Reserve: <span id="reserveCount">0</span></h3>
+                    </div>
+                    </div>
+
+                    <div class="main-menu">
+
+                  <div class="grid-cards">
+
+                        <div class="cart">
+                            
+                            <img src="Bicol Express.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Bicol Express</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="dish.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Griiled Tilapia</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P80</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Easy Pork Belly Sisig.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Pork Sisig</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P90</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+
+                        <div class="cart">
+                            
+                            <img src="Filipino-style Chicken Curry.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Chicken Curry</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Pork Menudo Recipe.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Pork Menudo</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Kare Kare Recipe.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Kare Kare</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P90</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+
+                        <div class="cart">
+                            
+                            <img src="Chicken Tinola.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Chicken Tinola</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Dinuguan.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Dinuguan</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P50</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="fish.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Daing</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P30</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+
+                        <div class="cart">
+                            
+                            <img src="Pork Adobo.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Pork Abodo</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Sinigang.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Sinigang</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="tortang talong.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Tortang Talong</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P30</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Adobong pusit.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Adobong pusit</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Banana Cue .jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Banan Cue</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P15</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="bulalo.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Bulalo</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="dinakdakan.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Dinakdakan</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P50</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Giniling.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Giniling/span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P60</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Halo-halo.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Halo-Halo</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P25</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Inihaw na Liempo.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Inihaw na Liempo</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P80</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Leche flan.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Leche flan</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P45</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Munggo.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Munggo</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P40</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Pansit Palabok.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Pansit Palabok</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy 280</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Lechon Piggy.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Lechon</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P175</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                        <div class="cart">
+                            
+                            <img src="Mango float.jpg" alt="bicol express">
+                           <div class="dish-description">
+                            <span class="dish-name">Mango float</span>
+                           <div class="menu-btns">
+                            <button class="Buy-cart">Buy P50</button>
+                            <button class="Add-cart">Reserve</button>
+
+                           </div>
+                        </div>
+                        </div>
+
+                       
+
+                  </div>
+
+                
+                </div>
+
+                </section>
+
+
+
+
+
+
+
+                <section id="reserve" class="page hidden">
+                    
+                    
+
+                    <div class="reserve-form">
+                        
+
+                            <div class="reserve-title">
+                                <h2>Reserve a Table</h2>
+                                <span>Book your spot in advance. Walk-ins welcome too!</span>
+                            </div>
+                            
+                        <div class="form">
+                           
+                                <p>Causi<span style="color: #C0DD97;">na</span></p>
+                           
+                            <input type="text" name="" id="userName" placeholder="Enter your name" required>
+                            <input type="tel" name="" id="userContact" placeholder="Enter your Contact Number" required>
+                            <input type="date" name="" id="userDate" required>
+                            <input type="number" name="" id="userQuantity" placeholder="Number of Guest" required>
+                            <button id="submitBtn">Confirm reservation</button>
+                        </div>
+                    
+             
+                    </div>
+
+
+                    
+
+                    <div class="reserve-table">
+                       
+                                <h2>Causina Table</h2>
+                          
+                                    <div class="costumer-table">
+
+                                        <div  class=" table-title">
+                                            <h3>    
+                                                <span style="color: #C0DD97;">Causi<span style="color: white;">na</span></span> 
+                                                
+                                                Schedule</h3>
+                                        </div>
+
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>#</th>
+                                                    <th>Guest</th>
+                                                    <th>Date</th>
+                                                    <th>Quantity</th>
+                                                    <th>Action</th>
+                                                </tr>
+                                            </thead>
+
+
+                                            <tbody id="tbody">
+                                                
+                                            </tbody>
+
+                                        </table>
+
+
+
+                                    </div>
+
+
+                    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </section>
+
+
+
+
+
+
+
+
+            </main>
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+
+</body>
+</html>
